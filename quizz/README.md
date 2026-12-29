@@ -1,0 +1,1 @@
+This exercise tests a score-classification function that converts numerical scores into letter grades. It also checks whether a `ValueError` is raised when a score is outside the valid range of 0–100. The tests focus on grade boundaries and valid range endpoints.
