@@ -1,0 +1,1 @@
+This subfolder shows how to organize automated unit tests using **Test Classes** (`Test*`) in Pytest. Grouping similar test cases into classes makes the code easier to read and manage. It also helps organize tests by component, provides clearer test reports, and allows fixtures to be shared at the class level.
