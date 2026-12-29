@@ -1,0 +1,1 @@
+This subfolder focuses on **Boundary Value Analysis (BVA) and Edge Case Testing**. It shows why testing values at the limits of an input range is important because errors often occur around boundaries. By checking values just below, exactly at, and just above the limits, tests can identify mistakes that might be missed when testing only normal input values.
