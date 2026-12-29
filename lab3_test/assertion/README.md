@@ -1,0 +1,1 @@
+This subfolder covers different assertion techniques in Pytest. The `test_floats.py` file shows how to compare floating-point numbers accurately using `pytest.approx()`, while `test_collections.py` focuses on checking Python data structures such as lists, dictionaries, and sets, including their values, ordering, and operations.
