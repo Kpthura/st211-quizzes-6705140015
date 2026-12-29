@@ -1,0 +1,1 @@
+This subfolder focuses on **Positive and Negative Testing** by checking how a program handles both valid and invalid inputs. Positive testing ensures that the program produces the expected results with correct input, while negative testing checks whether it handles incorrect or unexpected input properly by raising the appropriate errors, such as `ValueError` or `TypeError`.
