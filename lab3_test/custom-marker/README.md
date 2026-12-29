@@ -1,0 +1,1 @@
+This directory explains how to set up Pytest using the `pytest.ini` configuration file. It shows how to manage test settings, file discovery paths, command-line options, and custom markers. It also compares the normal marker warnings with strict validation enabled by `--strict-markers`.
