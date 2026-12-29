@@ -1,0 +1,1 @@
+This folder provides an improved version of the **Fat Test** example found in [`bad-test/`](https://github.com/AeintKyiPyarSoe/st211-quizzes-6705140003/blob/main/Lab02-EffectiveTestCases/bad-test/README.md). The tests are redesigned to check one specific function at a time and follow the **Arrange-Act-Assert (AAA)** structure, making them easier to read, understand, and maintain.
