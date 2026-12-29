@@ -1,0 +1,1 @@
+This subfolder highlights the importance of **Descriptive Test Naming**. Well-named tests act as documentation by explaining how the software is expected to work. Clear and organized test names also help developers quickly identify which functionality has failed when checking test results, without needing to read the actual test code.
